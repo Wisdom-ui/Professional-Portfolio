@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisdom Nwosu - Professional Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #FBF9F6; --text-color: #2C2C2C; --heading-color: #1A1A1A;
+            --accent-color: #D9574B; --secondary-color: #6B7A8F; --border-color: #E6E1DA;
+            --card-bg: #FFFFFF; --glass-bg: rgba(251, 249, 246, 0.9);
+            --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.05);
+            --font-heading: 'Playfair Display', serif; --font-body: 'Zen Maru Gothic', sans-serif;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+        body { font-family: var(--font-body); line-height: 1.8; color: var(--text-color); background-color: var(--bg-color); font-weight: 400; }
+        h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--heading-color); font-weight: 600; line-height: 1.2; }
+        header { padding: 8rem 1rem 5rem; text-align: center; background-color: var(--bg-color); }
+        header h1 { font-size: 4rem; font-weight: 400; margin-bottom: 1rem; }
+        header h1 span { font-weight: 800; color: var(--accent-color); }
+        header p { font-size: 1.1rem; color: var(--secondary-color); font-weight: 300; letter-spacing: 0.05em; text-transform: uppercase; }
+        nav { background: var(--glass-bg); backdrop-filter: blur(10px); padding: 1rem; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 100; text-align: center; }
+        nav a { color: var(--text-color); text-decoration: none; font-family: var(--font-body); font-weight: 500; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.5rem 1rem; margin: 0 0.5rem; transition: color 0.3s ease; }
+        nav a:hover { color: var(--accent-color); }
+        .container { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
+        section { padding: 4rem 0; border-bottom: 1px solid var(--border-color); opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        section.visible { opacity: 1; transform: translateY(0); }
+        h2 { font-size: 2.5rem; font-weight: 400; margin-bottom: 2rem; }
+        h3 { font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; }
+        h4 { font-size: 1.1rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; color: var(--secondary-color); }
+        p { margin-bottom: 1.5rem; font-size: 1.05rem; font-weight: 300; }
+        details { margin-bottom: 1.5rem; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 2px; transition: all 0.3s ease; }
+        details:hover { box-shadow: var(--shadow-soft); }
+        details[open] { border-left: 4px solid var(--accent-color); }
+        summary { cursor: pointer; font-family: var(--font-heading); font-size: 1.2rem; font-weight: 600; padding: 1.5rem; list-style: none; position: relative; }
+        summary::-webkit-details-marker { display: none; }
+        summary::after { content: '+'; position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%); font-size: 1.5rem; color: var(--accent-color); }
+        details[open] summary::after { content: '−'; }
+        .details-content { padding: 0 1.5rem 1.5rem; }
+        .highlight-box { background: var(--bg-color); border-left: 2px solid var(--accent-color); padding: 1.5rem; margin-top: 1.5rem; font-weight: 300; }
+        ul { margin-bottom: 1.5rem; padding-left: 1.2rem; }
+        li { margin-bottom: 0.8rem; font-weight: 300; }
+        footer { text-align: center; padding: 3rem; font-size: 0.8rem; color: var(--secondary-color); border-top: 1px solid var(--border-color); text-transform: uppercase; letter-spacing: 0.1em; }
+        .repo-link { display: inline-block; padding: 0.5rem 1rem; background: var(--heading-color); color: var(--bg-color); text-decoration: none; font-size: 0.8rem; margin-top: 1rem; transition: background 0.3s; }
+        .repo-link:hover { background: var(--accent-color); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Professional <span>Growth</span></h1>
+        <p>Experiences, Projects, and Impact</p>
+    </header>
+    <nav>
+        <a href="spiritual.html">Go to Spiritual Portfolio</a>
+    </nav>
+    <div class="container">
+        <section id="section-b" class="reveal">
+            <h2>Professional Introduction</h2>
+            <p>I am a data driven and creative IT professional with a strong foundation in AWS cloud engineering, enterprise security policies, and digital marketing. I am certified as an AWS Cloud Practitioner and hold a Google Analytics certification. With hands on experience in technical support, data analysis, and leading remote teams, I bridge deep technical troubleshooting with clear communication and human centered collaboration.</p>
+            
+            <h3>Core Technical Competencies</h3>
+            <ul>
+                <li><strong>Cloud and Infrastructure:</strong> AWS (VPC, EC2, RDS, CloudWatch, GuardDuty), Microsoft Azure, Terraform</li>
+                <li><strong>Security and Networking:</strong> IAM, KMS, CloudTrail, VPN, Linux Server Hardening, SELinux</li>
+                <li><strong>Data and Development:</strong> Python, PostgreSQL, Power BI, React, Node.js</li>
+            </ul>
+
+            <h3>Professional Experience</h3>
+            <h4>Resume Feedback Tool Analyst | Ensign College (Jan 2026 to May 2026)</h4>
+            <p>Built a tool for resume building and trained AI for customization. Designed focus groups comparing AI tools, synthesizing quantitative and qualitative feedback to directly inform vendor adoption strategy.</p>
+            <div class="highlight-box">
+                <p><strong>Impact:</strong> Reduced resume building errors by 50 percent and saved the organization an estimated 40 plus hours of internal testing.</p>
+            </div>
+
+            <h4>Digital Marketing Manager | FlyHire (Mar 2026 to May 2026)</h4>
+            <p>Trained marketing analysts on digital marketing, sales, SEO optimization, and HubSpot. Helped companies increase SEO and generate leads.</p>
+            <div class="highlight-box">
+                <p><strong>Impact:</strong> Led to a 10 percent increase in the internship learning program and helped businesses retain partnerships through improved lead generation.</p>
+            </div>
+
+            <h4>Digital Marketing Associate | Pearl27 (Dec 2025 to Present)</h4>
+            <p>Executed multi platform content strategies across Reddit, Facebook, and Instagram. Analyzed weekly performance metrics and led a remote team of 5 plus associates.</p>
+            <div class="highlight-box">
+                <p><strong>Impact:</strong> Achieved a 20 percent increase in audience engagement, a 15 percent improvement in conversion rates, and a 12 percent increase in overall team productivity.</p>
+            </div>
+        </section>
+
+        <section id="section-c" class="reveal">
+            <h2>Integrated Projects and Impact</h2>
+            <p>Click on each project below to expand and read the technical details and the measurable impact of the work.</p>
+            
+            <details>
+                <summary>Project 1: AWS Cloud Artifact Hub and GovCIO Pitch</summary>
+                <div class="details-content">
+                    <p><strong>Technical Description:</strong> Targeted enterprise AWS management and hybrid environment maintenance. Demonstrated mastery of Amazon VPC isolation, EC2 Auto Scaling, and RDS Multi AZ fault tolerant deployments. Configured real time system health metrics with CloudWatch and API logging via CloudTrail.</p>
+                    <div class="highlight-box">
+                        <p><strong>Impact:</strong> Delivered a high availability architecture that ensures systems remain strong and handle demand seamlessly. The centralized logging and observability strategy significantly reduces downtime risk for public sector systems.</p>
+                    </div>
+                </div>
+            </details>
+            
+            <details>
+                <summary>Project 2: BitBeat Inc. Enterprise Security and Compliance Policy</summary>
+                <div class="details-content">
+                    <p><strong>Technical Description:</strong> Defined shared responsibility boundaries between AWS physical hardware and guest OS security. Mandated AWS KMS key management, hardware MFA, Least Privilege access, and STS temporary credentials. Integrated Amazon GuardDuty for machine learning threat analysis.</p>
+                    <div class="highlight-box">
+                        <p><strong>Impact:</strong> Eliminated static keys and unencrypted local storage vulnerabilities. The automated compliance drift detection via AWS Config ensures the organization remains enterprise ready and secure against emerging threats.</p>
+                    </div>
+                </div>
+            </details>
+
+            <details>
+                <summary>Project 3: Interactive AWS Study Game (Web Platform)</summary>
+                <div class="details-content">
+                    <p><strong>Technical Description:</strong> Developed a gamified Cloud Practitioner practice engine testing elasticity, S3, IAM permissions, GuardDuty, and CloudTrail. Features categorized knowledge domains, real time explanations, and progress analytics dashboards.</p>
+                    <p><a href="https://github.com/Wisdom-ui/Week_5-Project" target="_blank" class="repo-link">View GitHub Repo 1</a> <a href="https://github.com/Wisdom-ui/Week5_Site" target="_blank" class="repo-link">View GitHub Repo 2</a> <a href="https://github.com/Wisdom-ui/Project-portfolio" target="_blank" class="repo-link">View GitHub Repo 3</a></p>
+                    <div class="highlight-box">
+                        <p><strong>Impact:</strong> Transformed static exam preparation into an interactive learning tool. Reinforces best practices through detailed answer rationales, improving user readiness and retention of AWS concepts.</p>
+                    </div>
+                </div>
+            </details>
+
+            <details>
+                <summary>Project 4: Linux Server Performance Tuning and Security Hardening</summary>
+                <div class="details-content">
+                    <p><strong>Technical Description:</strong> Hardened a production style Linux server environment by configuring kernel runtime parameters, hardening SSH with key based authentication, enforcing default deny firewalls, enabling SELinux mandatory access controls, and implementing granular sudo policies.</p>
+                    <div class="highlight-box">
+                        <p><strong>Impact:</strong> Eliminated privilege escalation pathways while maintaining zero downtime service deployments. Improved system responsiveness under peak load and ensured user privacy was protected during security monitoring.</p>
+                    </div>
+                </div>
+            </details>
+        </section>
+    </div>
+    <footer><p>&copy; 2024 Wisdom Nwosu. All rights reserved.</p></footer>
+    <script>
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+            });
+        }, { root: null, threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+        revealElements.forEach(element => { revealObserver.observe(element); });
+    </script>
+</body>
+</html>
